@@ -1,0 +1,98 @@
+body {
+    font-family: Arial;
+    background-color: aliceblue;
+    padding: 40px 0;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+span {
+    color: red;
+}
+
+.container {
+    box-shadow: 0 0 20px gray;
+    width: 1150px;
+    margin: 0 auto 0 auto;
+    background-color: white;
+}
+
+section,
+header{
+    padding: 10px 60px 20px 60px;
+    background-color: white;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 60px;
+}
+
+header ul {
+    list-style: none;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+.address-icon {
+    width: 25px;
+    height: 25px;
+    background-color: rgb(252, 252, 252);
+    margin-right: 3px;
+    padding: 5px;
+    vertical-align: middle;
+
+}
+
+.circle {
+    border-radius: 50%;
+}
+
+.profil-img-size {
+    width: 180px;
+    height: 140px;
+}
+
+section ul{
+    list-style: none;
+    padding: 0;
+}
+
+
+.cv-download-file {
+    border: 2px solid cornflowerblue;
+    color: black;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: inline-block;
+    margin-top: 20px;
+    border-radius: 26px;
+    transition: backgrround-color 0.5s;
+    box-shadow: 0 0 20px gold;
+}
+
+.cv-download-file:hover {
+    color: white;
+    background-color: cornflowerblue;
+}
+
+.cv-download-file:focus{
+    outline: none;
+    color: white;
+    background-color: cornflowerblue;
+}
+
+.cv-download-file:active{
+    text-decoration: underline;
+}
